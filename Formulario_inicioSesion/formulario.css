@@ -1,0 +1,319 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: url(/img/bg-betowa.webp);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/*Todo el contenedor del formulario*/
+.contenedor-formulario {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 40px 5px rgba(151, 186, 252, 0.7);
+  width: 100%; /* ancho relativo */
+  max-width: 500px; /* límite en pantallas grandes */
+  padding: 20px;
+  text-align: center;
+  max-height: 95vh; /* nunca más alto que la pantalla */
+  overflow-y: auto;/* scroll interno si se pasa */
+  box-sizing: border-box;
+}
+
+/*Estilo del encabezado del formulario*/
+.encabezado-form {
+  display: flex;
+  justify-content: space-between;
+}
+
+.encabezado-form img {
+  height: 35px;
+  max-width: 100%;
+}
+
+.encabezado-form span {
+  font-size: 20px;
+  color: rgb(155, 153, 153);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.encabezado-form a {
+  margin-bottom: 100px;
+  text-decoration: none;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  transition: 0.5s;
+}
+
+.encabezado-form a:hover {
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
+/*Estilo del Tab de inicio de sesion*/
+.sesion_registro {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  gap: 35px;
+}
+
+.sesion_registro .iniciar_sesion {
+  border-bottom: 2px solid #27ae60;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.iniciar_sesion a {
+  text-decoration: none;
+  color: #27ae60;
+}
+
+/*Estilo del Tab de Registro*/
+.registrarse {
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 23px;
+}
+
+.registrarse a {
+  text-decoration: none;
+  color: #9b9b9b;
+}
+
+.registrarse:hover {
+  border-bottom: 2px solid #27ae60;
+}
+
+/*Estilo de los input1 - documento entidad*/
+.input1 {
+  margin-bottom: 15px;
+  text-align: left;
+  margin-top: 30px;
+}
+
+.input1 label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 18px;
+  color: #444;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+.input1 select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 18px;
+  outline: none;
+  transition: 0.3s;
+  font-family: sans-serif;
+}
+
+/*Estilo del input2 - Numero de documento*/
+
+.input2 {
+  margin-bottom: 15px;
+  text-align: left;
+  padding-right: 28px;
+  margin-top: 30px;
+}
+
+.input2 label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 18px;
+  color: #444;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+.input2 input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  font-family: sans-serif;
+  font-size: 18px;
+}
+
+/*Estilo del input3 - Contraseña*/
+.input3 {
+  text-align: left;
+  padding-right: 28px;
+  margin-bottom: 50px;
+  margin-top: 30px;
+}
+
+.input3 label {
+  display: block;
+  color: #444;
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.input3 input {
+  width: 100%;
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 18px;
+}
+
+.input1 select:focus {
+  border-color: #27ae60;
+}
+
+.input2 input:focus {
+  border-color: #27ae60;
+}
+
+.input3 input:focus {
+  border-color: #27ae60;
+}
+
+/*boton iniciar sesion*/
+#btn {
+  display: block;
+  background: linear-gradient(to right, #2ecc71, #27ae60);
+  border: none;
+  padding: 12px;
+  width: 90%;
+  color: #fff;
+  font-size: 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  text-align: center;
+  margin-top: 10px;
+  align-items: center;
+  margin-left: 15px;
+}
+#btn:hover{
+  background: #1f9c53;
+}
+
+/*Estilo de links de soporte*/
+.links-soporte {
+  margin-top: 40px;
+  font-size: 15px;
+  color: #666;
+}
+
+.links-soporte a {
+  color: #27ae60;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+
+/*Responsive de la pagina formulario - inicio sesion*/
+@media (max-width: 1024px) {
+  .contenedor-formulario {
+    max-width: 450px;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .contenedor-formulario {
+    width: 95%;
+    max-width: 400px;
+    border-radius: 10px;
+    max-height: none;
+  }
+
+  .encabezado-form {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .sesion_registro {
+    gap: 20px;
+  }
+
+  #btn {
+    font-size: 16px;
+    margin-left: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contenedor-formulario {
+    width: 100%;
+    border-radius: 0;
+    padding: 12px;
+    box-shadow: none;
+  }
+
+  .encabezado-form img {
+    height: 28px;
+  }
+
+  .encabezado-form span {
+    font-size: 14px;
+  }
+
+  .sesion_registro {
+    gap: 15px;
+    font-size: 16px;
+  }
+
+  .input1 label,
+  .input2 label,
+  .input3 label {
+    font-size: 14px;
+  }
+
+  .input1 select,
+  .input2 input,
+  .input3 input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  #btn {
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .links-soporte {
+    font-size: 12px;
+  }
+
+  .footer {
+    font-size: 11px;
+    text-align: center;
+  }
+}

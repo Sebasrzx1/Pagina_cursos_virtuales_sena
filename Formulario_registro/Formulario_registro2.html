@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/Formulario_registro/formulario_registro2.css">
+  <title>Registrarse - Betowa</title>
+</head>
+
+<body>
+  <!--Contenedor padre de todo el formulario-->
+  <div class="contenedor-formulario">
+
+    <div class="encabezado-form"> <!--Opcion de volver al home y logo betowa-->
+
+      <a href="/Home_page/home.html">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class=""
+          style="color: green;">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg> <span>Regresar a betowa</span>
+      </a>
+
+      <img src="/img/betowa.jpg" alt="betowa">
+
+    </div>
+
+
+    <!--Crear los tabs de inicio de sesion y registro-->
+    <div class="sesion_registro">
+
+      <div class="iniciar_sesion">
+        <a href="/Formulario_inicioSesion/formulario_iniciarSesion.html">Iniciar sesión</a>
+      </div>
+
+      <div class="registrarse">
+        <a href="">Registrarse</a>
+      </div>
+
+    </div>
+
+ 
+    <div class="form-contenido"> <!--Inputs y labels-->
+
+      <div class="progreso"> <!--Simulamos una barra de progreso del formulario-->
+        <div class="barra">1</div>
+        <div class="barra2">2</div>
+        <div class="barra3">3</div>
+      </div>
+
+
+      <h3>Información básica</h3> <!--Titulo del requerimiento-->
+
+      <!--Label y input para digitar el nombre-->
+      <label for="nombre">Nombre(s) *</label>
+      <input type="text" id="nombre" required placeholder="Sebastian">
+
+       <!--Label y input para digitar el primer apellido-->
+      <label for="apellido1">Primer apellido *</label>
+      <input type="text" id="apellido1" required placeholder="Ramirez">
+
+       <!--Label y input para digitar el segundo apellido-->
+      <label for="apellido2">Segundo apellido (opcional)</label>
+      <input type="text" id="apellido2" placeholder="Carlosama">
+
+      <!--Label y input date para digitar la fecha de nacimiento-->
+      <label for="fecha">Fecha de nacimiento *</label>
+      <input type="date" id="fecha" required>
+
+      <!--Label y input select option para escoger un lugar de nacimiento (opciones limitadas) -->
+      <label for="lugar">Lugar de nacimiento *</label>
+      <select id="lugar" required>
+        <option value="">Seleccione...</option>
+        <option value="bogota">Bogotá</option>
+        <option value="medellin">Medellín</option>
+        <option value="cali">Cali</option>
+        <option value="cali">Palmira</option>
+        <option value="cali">Pradera</option>
+      </select>
+
+      <!--label input check para escoger un estrato -->
+      <label>Estrato socioeconómico *</label>
+      <div class="estratos">
+        <button type="button">1</button>
+        <button type="button">2</button>
+        <button type="button">3</button>
+        <button type="button">4</button>
+      </div>
+
+
+      <h3>Datos de contacto</h3><!--titulo del siguiente requerimiento-->
+
+      <!--Label y input select option para escoger la ciudad de residencia (opciones muy limitadas) -->
+      <label for="ciudad">Ciudad de residencia *</label>
+      <select id="ciudad" required>
+        <option value="">Seleccione...</option>
+        <option value="bogota">Bogotá</option>
+        <option value="medellin">Medellín</option>
+        <option value="cali">Cali</option>
+        <option value="cali">Palmira</option>
+        <option value="cali">Pradera</option>
+      </select>
+      
+      <!--Label y input para digitar el numero de telefono del usuario-->
+      <label for="telefono">Teléfono *</label>
+      <input type="tel" id="telefono" required placeholder="3025059089">
+
+      <!--Label y input para digitar el correo electronico del usuario-->
+      <label for="email">Correo electrónico *</label>
+      <input type="email" id="email" required placeholder="sramirezcarlosama@gmail.com">
+
+
+        <div class="contenedor-continuar"> <!--Creamos contenedor donde estara la opcion de volver a la seccion anterior del formulario y una opcion de continuar con el registro de datos-->
+
+        <a href="/Formulario_registro/Formulario_registro1.html" class="contentedor-volver"> <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg> <span class="volver">Volver</span></a> <!--boton opcion de volver a la seccion anterior-->
+
+        <a class="btn-continuar" href="/Formulario_registro/Formulario_registro3.html">Continuar</a> <!--boton para continuar con el formulario-->
+      
+      </div> 
+
+    </div>
+
+    <!--footer del formulario-->
+    <div class="footer">
+      © 2025 Betowa. Todos los derechos reservados.
+    </div>
+
+  </div>
+</body>
+
+</html>

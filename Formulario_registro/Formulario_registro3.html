@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/Formulario_registro/formulario_registro3.css">
+  <title>Registrarse - Betowa</title>
+</head>
+
+<body>
+  <!--Contenedor padre de todo el formulario-->
+  <div class="contenedor-formulario">
+
+     <div class="encabezado-form"> <!--Opcion de volver al home y logo betowa-->
+
+      <a href="/Home_page/home.html">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class=""
+          style="color: green;">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg> <span>Regresar a betowa</span>
+      </a>
+
+      <img src="/img/betowa.jpg" alt="betowa">
+
+    </div>
+
+
+      <!--Crear los tabs de inicio de sesion y registro-->
+    <div class="sesion_registro">
+
+      <div class="iniciar_sesion">
+        <a href="/Formulario_inicioSesion/formulario_iniciarSesion.html">Iniciar sesión</a>
+      </div>
+
+      <div class="registrarse">
+        <a href="">Registrarse</a>
+      </div>
+
+    </div>
+
+
+
+    <div class="form-contenido">
+
+    <div class="progreso"> <!--Simulamos una barra de progreso del formulario-->
+        <div class="barra">1</div>
+        <div class="barra2">2</div>
+        <div class="barra3">3</div>
+      </div>
+
+      <!--titulo del requerimiento-->
+      <h3>Definir contraseña</h3>
+
+      <!--Label y input para crear una contraseña-->
+      <label for="contraseña">Crear Contraseña *</label>
+      <input type="password" id="contraseña" required placeholder="Digite su nueva contraseña">
+
+      <!--Label y input para crear una contraseña-->
+      <label for="confiContraseña">Confirmar Contraseña *</label>
+      <input type="password" id="confiContraseña" required placeholder="Confirme su nueva contraseña">
+
+      <!--contendor para confirmar o volver-->
+      <div class="contenedor-continuar-volver">
+
+        <!--boton para volver a la seccion anterior-->
+        <a href="/Formulario_registro/Formulario_registro2.html" class="btn-volver"> <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" >
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg> <span class="volver">Volver</span>
+        </a>
+
+        <!--boton confirmar registro (incluye modal)-->
+
+        <!--Estilo del boton-->
+        <input type="checkbox" id="btn-modal">
+        <label for="btn-modal" class="lbl-modal">Confirmar</label>
+
+        <!--modal o ventana emergente-->
+        <div class="modal"> 
+
+            <div class="contenedor">
+              <header>¡REGISTRO EXITOSO!</header>
+
+              <a href="/Formulario_inicioSesion/formulario_iniciarSesion.html">X</a>
+              <div class="contenido">
+                <p>Usted ha sido registrado exitosamente a Betowa, la verificacion de su registro sera enviado al siguiente correo: <br><br> <strong>sramirezcarlosama@gmail.com</strong>
+                  <br><br><strong>¡Advertencia!</strong> Al cerrar esta ventana emergente automaticamente seras redirigido al inicio de sesion 
+                </p>
+              </div>
+            </div>
+
+        </div>
+
+      </div> 
+
+    </div>
+    <!--footer del formulario-->
+    <div class="footer">
+      © 2025 Betowa. Todos los derechos reservados.
+    </div>
+  </div>
+
+
+</body>
+
+</html>

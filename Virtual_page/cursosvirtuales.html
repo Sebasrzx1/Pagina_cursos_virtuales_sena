@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./estilovirtual.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Carreras Virtuales</title>
+</head>
+
+<body>
+  <header>
+
+    <div class="gov"><!--Contenedor logo GOV.CO-->
+      <img src="/img/gov-logo.svg" alt="Logo Gobierno">
+    </div>
+
+    <nav><!--creacion del navbar-->
+
+      <!--Contenedor logo betowa-->
+      <div class="contenedor-logo">
+        <img src="/img/sena-logo.svg" alt="Logo SENA">
+        <span>Betowa</span>
+      </div>
+
+      <!--links de redireccion nav bar (inicio, pruebas, certificados, ayuda y soporte)-->
+      <ul>
+       <li><a href="/Home_page/home.html">Inicio</a></li>
+        <li><a href="https://seleccion.senasofiaplus.edu.co/sofia-evaluacion/evaluaciones.html" target="_blank">Pruebas</a></li>
+        <li><a href="https://certificados.sena.edu.co/CertificadoDigital/com.sena.consultacer" target="_blank">Certificados</a></li>
+        <li><a href="https://portal.senasofiaplus.edu.co/" target="_blank">Ayuda y soporte</a></li>
+      </ul>
+
+      <!--Botones de inicio de sesion y registro-->
+      <div class="acciones"> 
+
+        <a id="botoniniciar" href="/Formulario_inicioSesion/formulario_iniciarSesion.html">Ingresar</a>
+        <a id="botonregistrar" href="">Registrarse</a>
+
+      </div>
+    </nav>
+
+
+    <!--Barra search-->
+    <div class="search">
+      <div class="search-bar">
+        <div class="search-input">
+          <i class="icon">💡</i>
+          <input type="text" placeholder="¿Qué te gustaría aprender?">
+        </div>
+
+        <div class="location-input">
+          <i class="icon">📍</i>
+          <select>
+            <option value="">Ubicación</option>
+            <option value="bogota">Bogotá</option>
+            <option value="medellin">Medellín</option>
+            <option value="cali">Cali</option>
+          </select>
+        </div>
+
+        <button class="search-btn">
+          🔍
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!--Asides izquierdos-->
+    <div class="asides">
+
+      <aside class="sidebar"> <!--primer aside-->
+        <h3>Modalidad</h3>
+        <ul>
+          <li>Presencial (598)</li>
+          <li>Virtual (405)</li>
+          <li>A distancia (6)</li>
+        </ul>
+      </aside>
+
+      <aside class="sidebar"> <!--segundo aside-->
+        <h3>Modalidad</h3>
+        <ul>
+          <li><strong>→ Virtual (405)</strong></li>
+        </ul>
+
+        <h3>Nivel de formación</h3>
+        <ul>
+          <li>Complementaria virtual (402)</li>
+          <li>Curso especial (3)</li>
+        </ul>
+
+        <h3>Área de conocimiento</h3>
+        <ul>
+          <li>Cliente (175)</li>
+          <li>Tecnologías de la (107)</li>
+        </ul>
+      </aside>
+
+    </div>
+
+    <section>
+      <!--Secciones de cursos-->
+
+      <div class="curso"> <!--primer curso-->
+        <a href="/Formulario_inicioSesion/formulario_iniciarSesion.html" class="">
+          <div class="titulo_flecha">
+            <h2>ACCIONES BASICAS PARA LA ATENCION DE UNA PERSONA CON AFECTACION DE LA SALUD</h2>
+            <img src="/img/flecha.png" alt="">
+          </div>
+          <div class="descripcion">
+            <p>40 horas</p>
+            <p>Complementaria</p>
+            <p>Complementaria virtual</p>
+            <p>14+ Restriccion de edad</p>
+            <p class="Inscripcion">Inscripcion Disponible</p>
+
+          </div>
+        </a>
+      </div><br>
+
+      <hr>
+
+      <div class="curso"> <!--Segundo curso-->
+        <a href="/Formulario_inicioSesion/formulario_iniciarSesion.html">
+          <div class="titulo_flecha">
+            <h2>ADMINISTRACION DE RECURSOS HUMANOS</h2>
+            <img src="/img/flecha.png" alt="">
+          </div>
+          <div class="descripcion">
+            <p>40 horas</p>
+            <p>Complementaria</p>
+            <p>Complementaria virtual</p>
+            <p>14+ Restriccion de edad</p>
+            <p class="Inscripcion">Inscripcion Disponible</p>
+          </div>
+        </a>
+      </div><br>
+
+      <hr>
+
+      <div class="curso"> <!--tercer curso-->
+        <a href="/Formulario_inicioSesion/formulario_iniciarSesion.html">
+          <div class="titulo_flecha">
+            <h2>ANALISIS Y CONTROL DE CALIDAD EN LA INDUSTRIA ALIMENTARIA </h2>
+            <img src="/img/flecha.png" alt="">
+          </div>
+          <div class="descripcion">
+            <p>40 horas</p>
+            <p>Complementaria</p>
+            <p>Complementaria virtual</p>
+            <p>14+ Restriccion de edad</p>
+            <p class="Inscripcion">Inscripcion Disponible</p>
+          </div>
+        </a>
+
+      </div><br>
+      <hr>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SENA - Todos los derechos reservados</p>
+
+    <div class="contenedor_footer">
+      <div class="direcciongene">
+        <h1>Direccion general</h1>
+        <p>Calle 57 No. 8 - 69 Bogotá D.C. (Cundinamarca), Colombia
+          El SENA brinda a la ciudadanía, atención presencial en las 33 Regionales y 118 Centros de Formación</p>
+      </div>
+    <div class="linea">
+      <h1>Linea de atencion</h1>
+      <p>Bogotá: +(57) 601 736 60 60
+        Línea gratuita resto del país:
+        018000910270</p>
+    </div>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,289 @@
+/* Ajustes generales */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: url(/img/bg-betowa.webp);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Contenedor principal adaptable */
+.contenedor-formulario {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 40px 5px rgba(151, 186, 252, 0.7);
+  width: 90%; /* ocupa 90% del ancho disponible */
+  max-width: 500px; /* nunca pasa de 500px */
+  padding: 20px;
+  max-height: 95vh; /* máximo alto de pantalla */
+  overflow-y: auto; /* scroll si se pasa */
+  box-sizing: border-box;
+}
+
+/* Ajuste del contenido con scroll interno */
+.form-contenido {
+  width: 100%;
+  max-height: 60vh; /* área de scroll relativa a la pantalla */
+  overflow-y: auto;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/*Estilo encabezado (opcion volver a betowa y logo betowa)*/
+.encabezado-form {
+    display: flex;
+    justify-content: space-between;
+}
+.encabezado-form span {
+  font-size: 20px;
+  color: rgb(155, 153, 153);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.encabezado-form img {
+    height: 35px;
+
+}
+.encabezado-form a {
+  margin-bottom: 100px;
+  text-decoration: none;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  transition: 0.5s;
+}
+
+.encabezado-form a:hover {
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
+/*Estilo del Tab de registro*/
+.sesion_registro {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  gap: 35px;
+}
+
+.sesion_registro .registrarse {
+  border-bottom: 2px solid #27ae60;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.registrarse a {
+  text-decoration: none;
+  color: #27ae60;
+}
+
+/*Estilo del Tab de iniciar sesion*/
+.iniciar_sesion {
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 23px;
+}
+
+.iniciar_sesion a {
+  text-decoration: none;
+  color: #9b9b9b;
+}
+
+.iniciar_sesion:hover {
+  border-bottom: 2px solid #27ae60;
+}
+
+
+/*Estilo de barra de progeso del registro*/
+.barra2 {
+  background-color: #45a049;
+  color: #45a049;
+  width: 100px;
+  height: 10px;
+  font-size: 1px;
+  border-radius: 20px;
+}
+
+.barra {
+  background-color: #d3d3d3;
+  color: #d3d3d3;
+  width: 100px;
+  height: 10px;
+  font-size: 1px;
+  border-radius: 20px;
+
+}
+
+.barra3 {
+  background-color: #d3d3d3;
+  color: #d3d3d3;
+  width: 100px;
+  height: 10px;
+  font-size: 1px;
+  border-radius: 20px;
+
+}
+
+.progreso {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+/* Inputs y selects adaptables */
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+label{
+  font-weight: bolder;
+  font-family: sans-serif;
+}
+
+input::placeholder{
+  color: black;
+}
+
+
+
+/* Estratos ajustables */
+.estratos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.estratos button {
+  flex: 1 1 20%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f0f0f0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.estratos button:hover {
+  background: #4CAF50;
+  color: white;
+}
+
+
+/* Botón continuar para seguir con el resgitro de datos */
+.btn-continuar {
+    padding: 12px;
+    padding-left: 40px;
+    padding-right: 40px;
+    border: none;
+    border-radius: 20px;
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-continuar:hover {
+    background: #45a049;
+}
+
+.contenedor-continuar {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/*Boton para volver a la seccion del formulario anterior*/
+.contentedor-volver{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid green;
+    padding: 12px;
+    border-radius: 20px;
+    color: black;
+}
+.contentedor-volver:hover{
+    background-color: #27ae60;
+    color: white;
+}
+
+
+/*Estilo del footer del formulario*/
+.footer{
+  display: flex;
+  justify-content: center;
+  color: #9b9b9b;
+  font-size: 12px;
+}
+
+
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .contenedor-formulario {
+    max-width: 450px;
+    padding: 15px;
+  }
+
+  .form-contenido {
+    max-height: 55vh;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  .contenedor-formulario {
+    width: 95%;
+    max-width: 400px;
+    border-radius: 10px;
+  }
+
+  .form-contenido {
+    max-height: none;/* en móvil dejamos que crezca */
+  }
+}
+
+@media (max-width: 480px) {
+  .contenedor-formulario {
+    width: 100%;
+    max-width: none;
+    border-radius: 0;
+    padding: 10px;
+    box-shadow: none;
+  }
+
+  .estratos button {
+    flex: 1 1 45%;
+    padding: 8px;
+  }
+
+}

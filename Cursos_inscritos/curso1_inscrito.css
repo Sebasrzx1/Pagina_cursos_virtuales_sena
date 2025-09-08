@@ -1,0 +1,278 @@
+/* RESET GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: "Poppins", sans-serif;
+  min-height: 100%;
+  background-color: #f9f9f9; /* un fondo neutro */
+  color: #222;
+  line-height: 1.5;
+}
+
+/* HEADER TOP GOV */
+.gov {
+  background-color: rgb(52, 101, 204);
+  padding: 10px 5%;
+}
+.gov img {
+  height: 30px;
+}
+
+/* NAV PRINCIPAL */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  background: linear-gradient(to right, #9361ff, #4ba0f9, #2dd8d3);
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.contenedor-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.contenedor-logo img {
+  height: 60px;
+  border-right: 1px solid white;
+  padding-right: 5px;
+}
+.contenedor-logo span {
+  font-weight: 700;
+  font-style: italic;
+  font-size: 2rem;
+  color: white;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+nav li a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+  transition: 0.3s;
+}
+nav li a:hover {
+  text-decoration: underline;
+  font-size: 20px;
+}
+
+.perfil {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+}
+.perfil img {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+}
+
+/* BANNER PERSONA, TITULO DEL CURSO Y BOTON DE INSCRIPCION*/
+.banner {
+  background: url(/img/bg-betowa.webp) center/cover no-repeat;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 10px;
+  color: white;
+  text-align: center;
+}
+.title_btninscrip {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+.title_btninscrip h1 {
+  font-size: 2.2rem;
+}
+.banner img {
+  max-height: 400px;
+  width: auto;
+  max-width: 100%;
+}
+
+/* SECCIÓN INFO */
+.seccion_info {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 60px auto;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+.sections_contenedor {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 600px;
+}
+.requisitos{
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.lista_req {
+  list-style: disc inside;
+}
+
+/* ASIDES */
+.asides_contenedor {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 350px;
+}
+
+.aside1 {
+  background: linear-gradient(to right, rgb(97, 86, 251), rgb(69, 0, 119));
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+}
+.aside1 h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.aside1 p {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.aside2 {
+  border-radius: 15px;
+  border: 1px solid rgb(0, 212, 0);
+  padding: 20px;
+  text-align: center;
+}
+.aside2 h2 {
+  font-size: 22px;
+  color: rgb(0, 223, 41);
+  margin-bottom: 10px;
+}
+.aside2 a {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  border-radius: 10px;
+  color: white;
+  background-color: rgb(0, 185, 0);
+  padding: 10px 20px;
+  transition: 0.2s;
+}
+.aside2 a:hover {
+  background-color: green;
+}
+
+/* Botones inscripción */
+.lbl-inscripcion{
+  font-weight: bold;
+  font-size: 16px;
+  padding: 10px 10px;
+  border-radius: 8px;
+  display: inline-block;
+  text-align: center;
+  border: 2px solid rgb(12, 142, 0);
+  color: white;
+  background: rgb(14, 163, 0);
+}
+.lbl-inscripcion2 {
+  background: #16a700;
+  color: white;
+  border: 2px solid #16a700;
+  width: 200px;
+  padding: 5px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: linear-gradient(to right, #9361ff, #4ba0f9, #2dd8d3);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+.contenedor_footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 20px;
+}
+.direcciongene, .linea {
+  max-width: 500px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  nav { 
+    padding: 15px 5%; 
+  }
+  .banner { 
+    flex-direction: column; 
+  }
+  .banner img { 
+    max-height: 300px; 
+  }
+  .seccion_info { 
+    flex-direction: column; align-items: center; 
+  }
+  .asides_contenedor { 
+    flex-direction: row; flex-wrap: wrap; justify-content: center; 
+  }
+}
+@media (max-width: 768px) {
+  nav { 
+    flex-direction: column; 
+    gap: 15px; 
+  }
+  nav ul { 
+    flex-direction: column; 
+    gap: 10px; 
+    text-align: center;
+  }
+  .perfil {
+     font-size: 16px; 
+    }
+  .title_btninscrip h1 { 
+    font-size: 1.5rem; 
+  }
+}
+@media (max-width: 480px) {
+  .perfil img { 
+    height: 35px; 
+    width: 35px; 
+  }
+  .perfil p { 
+    font-size: 14px;
+   }
+  .title_btninscrip h1 { 
+    font-size: 1.2rem; 
+  }
+  .aside1, .aside2 { 
+    width: 100%; 
+  }
+  .contenedor_footer { 
+    flex-direction: column; gap: 20px; 
+  }
+}

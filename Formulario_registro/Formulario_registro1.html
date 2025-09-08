@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/Formulario_registro/formulario_registro1.css">
+  <title>Registrarse - Betowa</title>
+</head>
+
+<body>
+  <!--Contenedor padre de todo el formulario-->
+  <div class="contenedor-formulario">
+
+    <div class="encabezado-form"> <!--Opcion de volver al home y logo betowa-->
+
+      <a href="/Home_page/home.html">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class=""
+          style="color: green;">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg> <span>Regresar a betowa</span>
+      </a>
+
+      <img src="/img/betowa.jpg" alt="betowa">
+
+    </div>
+
+    <!--Crear los tabs de inicio de sesion y registro-->
+    <div class="sesion_registro">
+
+      <div class="iniciar_sesion"><a href="/Formulario_inicioSesion/formulario_iniciarSesion.html">Iniciar sesión</a>
+      </div>
+
+      <div class="registrarse">
+        <a href="">Registrarse</a>
+      </div>
+
+    </div>
+
+    <!--Contenido del formulario-->
+    <div class="form-contenido">
+
+      <!--Simulamos una barra de progreso-->
+      <div class="progreso">
+        <div class="barra">1</div>
+        <div class="barra2">2</div>
+        <div class="barra3">3</div>
+      </div>
+
+      <!--Titulo del requerimiento y inputs-->
+      <h3>Documento de identificacion</h3>
+      <p>Para verificar tu identidad ingresa los datos solicitados de tu documento.</p>
+     
+      <!--Label y input sobre el tipo del documento para digitarlo-->
+      <label for="tipo-doc">Tipo de documento *</label>
+      <select id="tipo-doc" required>
+        <option value="">Seleccione...</option>
+        <option value="bogota">Cédula de Ciudadanía</option>
+        <option value="bogota">Tarjeta de Identidad</option>
+        <option value="bogota">Permiso por Protección Temporal</option>
+      </select>
+
+      <!--Label y input sobre el numero de documento para digitarlo-->
+      <label for="num-doc">Numero de documento *</label>
+      <input type="number" id="num-doc" required placeholder="1114621105">
+
+
+      <!--Label y select option para seleccionar el lugar de expedicion (opciones muy limitadas)-->
+      <label for="lugar-ex">Lugar de expedicion *</label>
+      <select id="lugar-ex" required>
+        <option value="">Seleccione...</option>
+        <option value="bogota">Bogotá</option>
+        <option value="medellin">Medellín</option>
+        <option value="cali">Cali</option>
+        <option value="cali">Palmira</option>
+        <option value="cali">Pradera</option>
+      </select>
+
+      <!--Label y input date para seleccionar la fecha de expedicion del documento-->
+      <label for="Fecha-ex">Fecha de expedición del documento *</label>
+      <input type="date" id="Fecha-ex" required>
+
+      <!--Boton para continuar con el registro de datos-->
+      <div class="contenedor-continuar">
+        <a class="btn-continuar" href="/Formulario_registro/Formulario_registro2.html">Continuar</a>
+      </div> 
+
+    </div>
+    
+    <div class="footer">
+      © 2025 Betowa. Todos los derechos reservados.
+    </div>
+
+  </div>
+
+</body>
+
+</html>
